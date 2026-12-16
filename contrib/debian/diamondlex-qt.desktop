@@ -1,0 +1,17 @@
+[Desktop Entry]
+Version=1.0
+Name=Diamondlex Core
+Comment=Connect to the Diamondlex P2P Network
+Comment[de]=Verbindung mit dem Diamondlex Peer-to-Peer-Netzwerk herstellen
+Comment[es]=Conectar a la red P2P de Diamondlex
+Comment[fr]=Se connecter au réseau pair à pair Diamondlex
+GenericName=Cryptocurrency Wallet
+Exec=diamondlex-qt %u
+Terminal=false
+Type=Application
+Icon=diamondlex128
+MimeType=x-scheme-handler/diamondlex;
+Categories=Office;Finance;Network;
+Keywords=diamondlex;crypto;cryptocurrency;wallet;blockchain;
+StartupNotify=true
+StartupWMClass=Diamondlex-qt
