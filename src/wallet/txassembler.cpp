@@ -216,7 +216,7 @@ void TxAssembler::CreateTransaction_Locked(
     AddTxInputs(new_tx);
 
     // Now build the MWEB side of the transaction
-    if (new_tx.mweb_type != MWEB::TxType::DIAMONDLEX_TO_DIAMONDLEX) {
+    if (new_tx.mweb_type != MWEB::TxType::DLT_TO_DLT) {
         MWEB::Transact(m_wallet).AddMWEBTx(new_tx);
     }
 

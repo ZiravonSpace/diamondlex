@@ -124,7 +124,7 @@ void Transact::AddMWEBTx(InProcessTx& new_tx)
     CAmount dlt_change = 0;
     if (new_tx.change_position != -1) {
         assert(new_tx.tx.vout.size() > (size_t)new_tx.change_position);
-        diamondlex_change = new_tx.tx.vout[new_tx.change_position].nValue;
+        dlt_change = new_tx.tx.vout[new_tx.change_position].nValue;
     }
 
     // Calculate pegin_amount
